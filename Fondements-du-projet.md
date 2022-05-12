@@ -16,10 +16,10 @@ Le transport ponctuel ou régulier sur le modèle du covoiturage :
 
 Bien que de nombreuses solutions de transport en commun soient mises en place afin de permettre aux citoyens de se déplacer et de réduire l’impact environnemental individuel, le nombre de sièges libres dans les véhicules restent excessivement élevé. S’il existe déjà des solutions axées sur l’optimisation financière du coût du trajet (covoiturage, véhicule de tourisme avec chauffeur), EcoCar propose de garder ces mêmes avantages mais de mettre en avant une approche responsable et bienveillante en créant du lien entre les usagers afin de renforcer la solidarité au sein de la communauté.
 Voici quelques exemples des raisons pouvant amener des personnes à utiliser EcoCar :
-* La volonté d’optimiser le coût du trajet
-* Un maillage des réseaux de transport en commun peu adaptés aux besoins de l’usager
-* L’impossibilité de déplacement dû à des difficultés à conduire (handicapés, personnes âgés, suspension du permis)
-* Les incertitudes liées si ce n’est les périodes avec des grèves des transports en commun
-* Et enfin en cas de panne subite de son propre véhicule.
+> * La volonté d’optimiser le coût du trajet
+> * Un maillage des réseaux de transport en commun peu adaptés aux besoins de l’usager
+> * L’impossibilité de déplacement dû à des difficultés à conduire (handicapés, personnes âgés, suspension du permis)
+> * Les incertitudes liées si ce n’est les périodes avec des grèves des transports en commun
+> * Et enfin en cas de panne subite de son propre véhicule.
 
 
