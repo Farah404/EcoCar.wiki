@@ -7,3 +7,5 @@ De manière plus pragmatique, le ratio de l’EcoCoin par rapport au cours moné
 
 ![farahcoin](https://user-images.githubusercontent.com/96427557/168079313-5cf59fdf-aa42-468b-84c9-a2c1dbc39885.png)
 
+![farahhabibistore](https://user-images.githubusercontent.com/96427557/168079496-91da631b-3e3d-42fb-97c7-bb416062422e.png)
+
