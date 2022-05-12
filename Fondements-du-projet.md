@@ -3,10 +3,10 @@ L’objectif est de permettre aux particuliers de rendre ou de demander des serv
 
 1. Ces services de transport comportent : 
 Le transport ponctuel ou régulier sur le modèle du covoiturage :
-* Covoiturage domicile-travail
-* Covoiturage domicile-école/université : pratique entre les personnes fréquentant les mêmes écoles ou universités, ou encore covoiturer entre familles pour ramener les enfants à l’école
-* Covoiturage évènements : regroupe des personnes cherchant à effectuer le même trajet lors d’événement occasionnel (concerts, événements sportifs, conférences etc.)
-* Covoiturage voyage : mettre en relation des personnes pour des trajets longues distances désirant voyager à la même ville ou même pays de façon régulière ou occasionnel
+> * Covoiturage domicile-travail
+> * Covoiturage domicile-école/université : pratique entre les personnes fréquentant les mêmes écoles ou universités, ou encore covoiturer entre familles pour ramener les enfants à l’école
+> * Covoiturage évènements : regroupe des personnes cherchant à effectuer le même trajet lors d’événement occasionnel (concerts, événements sportifs, conférences etc.)
+> * Covoiturage voyage : mettre en relation des personnes pour des trajets longues distances désirant voyager à la même ville ou même pays de façon régulière ou occasionnel
 1. Le transport ponctuel à la demande
 1. Le transport de colis
 1. La location de véhicule
