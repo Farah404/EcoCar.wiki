@@ -1,8 +1,8 @@
 EcoCar vise à renforcer la solidarité et le maillage territorial en apportant une solution technique intuitive et pratique qui met en relation les usagers ayant un besoin de transport d’une part et ceux effectuant déjà ce trajet ou pouvant l’effectuer d’autre part.
 L’objectif est de permettre aux particuliers de rendre ou de demander des services de transport aux autres membres de leur communauté via une plate-forme interactive. 
 
-Ces services de transport comportent : 
-1. Le transport ponctuel ou régulier sur le modèle du covoiturage :
+1. Ces services de transport comportent : 
+Le transport ponctuel ou régulier sur le modèle du covoiturage :
 * Covoiturage domicile-travail
 * Covoiturage domicile-école/université : pratique entre les personnes fréquentant les mêmes écoles ou universités, ou encore covoiturer entre familles pour ramener les enfants à l’école
 * Covoiturage évènements : regroupe des personnes cherchant à effectuer le même trajet lors d’événement occasionnel (concerts, événements sportifs, conférences etc.)
