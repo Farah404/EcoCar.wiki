@@ -3,4 +3,7 @@ En effet, cette monnaie d’échange est la garante des transactions entre tous 
 Cette monnaie interne leur permet de payer leurs réservations sur les prestations proposées par d’autres membres EcoCar, qu’elle soit de type covoiturage, transport de colis ou location de véhicule de particulier. Elle leur permet également d’acquérir des bonus visuels pour leur compte.
 Dans le cas où un membre souhaite clôturer son compte, il peut récupérer l'excédent d’EcoCoins éventuel résultant de la soustraction du solde de ses EcoCoins par le total d’EcoCoins acquis par moyen bancaire (achat de lots ou via l’abonnement). En revanche, si un membre voit son compte être supprimé par un administrateur suite à un non-respect des conditions d’utilisation, cet excédent éventuel ne sera pas reversé.
 L’EcoCoin vise à récompenser les membres qui voudraient rendre service sans avoir une appétence financière très importante, tout en leur permettant de pouvoir éventuellement bénéficier de services de prestation le moment venu. Il vise surtout à favoriser le nombre de membres prestataires au sein des membres EcoCar.
-De manière plus pragmatique, le ratio de l’EcoCoin par rapport au cours monétaire en vigueur permet de rémunérer la plateforme de manière dynamique, en permettant une fluctuation du cours d’EcoCoin en fonction du nombre d’utilisateurs et des besoins de la plateforme .
+De manière plus pragmatique, le ratio de l’EcoCoin par rapport au cours monétaire en vigueur permet de rémunérer la plateforme de manière dynamique, en permettant une fluctuation du cours d’EcoCoin en fonction du nombre d’utilisateurs et des besoins de la plateforme.
+
+![farahcoin](https://user-images.githubusercontent.com/96427557/168079313-5cf59fdf-aa42-468b-84c9-a2c1dbc39885.png)
+
