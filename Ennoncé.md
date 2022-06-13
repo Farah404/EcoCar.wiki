@@ -9,7 +9,7 @@ Un utilisateur peut être un PROVIDER et peut  :
 > -	Proposer le transport de colis lors de ses voyages, dans son véhicule ou via les transports en commun
 > -	Proposer de louer son véhicule pour une durée donnée
 > -	Personnaliser son profil
-> -	créditer son compte d’une certaine somme
+> -	Créditer son compte d’une certaine somme
 
 Un utilisateur peut également être un CONSUMER et peut 
 > -	Réserver une place sur un trajet, pour lui ou plusieurs personnes
